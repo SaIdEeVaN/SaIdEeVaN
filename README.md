@@ -1,15 +1,13 @@
 # Hi, I'm Sai Deevan 👋
 
-I'm a B.E. Computer Science and Engineering (Cyber Security) student at **Rajalakshmi Engineering College**. I'm passionate about DevOps and cybersecurity, and I spend most of my time in the Linux CLI, especially Debian, building, breaking and improving things.
+I study Computer Science and Engineering (Cyber Security) at **Rajalakshmi Engineering College**. I spend most of my time in the Linux terminal, building tools for developers and learning how to make deployments safer.
 
 ## 💫 About Me
-- 🔭 My portfolio is live at **[saideevan-portfolio.vercel.app](https://saideevan-portfolio.vercel.app)**. It's built with Next.js and deployed on Vercel.
-- 🔗 I'm the Technology Executive at the **[Blockchain Innovation Club, REC](https://bicrec.web.app)**, and I built and maintain the club's website.
-- 🔐 My latest project is **[SecretSentinel](https://github.com/SaIdEeVaN/secretsentinel)**, a secret scanner for application and Web3 repositories, published on PyPI as `secretsentinel-scanner`.
-- 👯 I'm keen to jump into Linux kernel development, DevOps pipelines and cybersecurity projects.
-- 🤝 I'm looking for mentorship and collaboration in DevOps and offensive/defensive security.
-- 🌱 I'm mastering the Linux CLI, exploring Rust for systems programming and sharpening my web development skills.
-- 💻 I run a dual-boot setup: Kali Linux for security testing and Windows for development (with Debian in WSL).
+- 🔐 I built **[SecretSentinel](https://github.com/SaIdEeVaN/secretsentinel)** to catch exposed credentials before a commit or during a GitHub Actions run. It's available [on PyPI](https://pypi.org/project/secretsentinel-scanner/).
+- 📚 I built **[Recallio](https://github.com/SaIdEeVaN/recallio)** so students can check a tutor's answer against their own notes. [Try the sample](https://recallio-sai.vercel.app) without signing in.
+- 🔗 As Technology Executive at the **[Blockchain Innovation Club, REC](https://bicrec.web.app)**, I built and maintain the club's website.
+- 🌱 I'm learning Rust for systems programming. I use Debian in WSL for development and Kali Linux for security testing.
+- 🤝 I'm looking for collaborators and mentors in DevOps, Linux kernel development and cybersecurity.
 
 ## 🌐 Socials
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://saideevan-portfolio.vercel.app)
@@ -19,12 +17,13 @@ I'm a B.E. Computer Science and Engineering (Cyber Security) student at **Rajala
 ## 🚀 Featured Projects
 | Project | What it does | Built with |
 | ------- | ------------ | ---------- |
-| **[SecretSentinel](https://github.com/SaIdEeVaN/secretsentinel)**<br>[On PyPI](https://pypi.org/project/secretsentinel-scanner/) · [Dashboard](https://secretsentinel-dashboard.onrender.com) (sign-in required) | A local-first secret scanner for application and Web3 projects. It scans current files and Git history with Gitleaks plus 18 Web3 rules for signing keys, mnemonics and RPC keys, and never stores or prints the secret value. It ships as a CLI, a pre-commit hook, a reusable GitHub Action and a dashboard for triaging findings. | Python, FastAPI, React, Vite, SQLite, PostgreSQL, Gitleaks, GitHub Actions |
+| **[SecretSentinel](https://github.com/SaIdEeVaN/secretsentinel)**<br>[On PyPI](https://pypi.org/project/secretsentinel-scanner/) · [Dashboard](https://secretsentinel-dashboard.onrender.com) (sign-in required) | Scans files and Git history with Gitleaks and 18 custom Web3 rules. The CLI, pre-commit hook and GitHub Action report where a secret was found without exposing its value. | Python, FastAPI, React, PostgreSQL, Gitleaks, GitHub Actions |
+| **[Recallio](https://github.com/SaIdEeVaN/recallio)**<br>[Try the sample](https://recallio-sai.vercel.app) | Turns notes, PDFs and text files into private study sets. Follow citations back to the source, review flashcards and retry missed quiz questions. The server checks tutor quotes against the cited passages. | Next.js, JavaScript, TypeScript, Supabase, PostgreSQL, Vercel AI Gateway |
 | **[Pathway (fork)](https://github.com/SaIdEeVaN/pathway)** | My fork of the open-source [Pathway](https://github.com/pathwaycom/pathway) data processing framework, which I use as a large real-world test target for SecretSentinel. My change is a reviewed `.secretsentinel.yml` with expiring exceptions for upstream test and example values. | Python, Rust, SecretSentinel |
 | **[VoicePath](https://github.com/SaIdEeVaN/voicepath)**<br>[Live demo](https://voicepath.vercel.app) | Voice-first skill discovery and scheme matching for Scheduled Caste beneficiaries under PM-AJAY. People describe their work out loud in Tamil, Hindi, English or a mix of them, and each match comes with a plain-language explanation. | Python, FastAPI, Next.js, TypeScript, Whisper, Piper |
-| **[Chess Engine](https://github.com/SaIdEeVaN/FOAI-Project)**<br>[Play it](https://foai-chess-engine.web.app) | A browser chess game against an engine written from scratch: negamax with alpha-beta pruning, iterative deepening, quiescence search, null-move pruning, MVV-LVA move ordering and a Zobrist-hashed transposition table, running in a Web Worker. It plays at roughly 1600–1700 Elo against a calibrated Stockfish. | React, Vite, JavaScript, Firebase |
-| **[BIC-REC Website](https://github.com/SaIdEeVaN/BIC-REC_Site)**<br>[Live site](https://bicrec.web.app) | The Blockchain Innovation Club's official website, with a neo-brutalist design system, Playwright tests and automatic deploys. | React, Vite, Tailwind CSS, Playwright, GitHub Actions |
-| **[Portfolio](https://github.com/SaIdEeVaN/portfolio)**<br>[Live site](https://saideevan-portfolio.vercel.app) | My personal site, with case-study pages for each project. CI runs lint, the build, type checks and end-to-end tests on every push. | Next.js, TypeScript, Tailwind CSS, Playwright |
+| **[Chess Engine](https://github.com/SaIdEeVaN/FOAI-Project)**<br>[Play it](https://foai-chess-engine.web.app) · [Benchmark](https://github.com/SaIdEeVaN/FOAI-Project/blob/main/REPORT.md) | Play against a browser-based engine or compare three search strategies on the same position in teaching mode. It scored about 1900–2000 on Stockfish 19's calibrated scale over 128 games at one second per move. | React, Vite, JavaScript, Web Workers, Firebase |
+| **[BIC-REC Website](https://bicrec.web.app)**<br>[Case study](https://saideevan-portfolio.vercel.app/projects/bic-rec) | The Blockchain Innovation Club's official site brings together events, achievements and member profiles. Playwright checks the layout and link previews at phone and desktop widths. | React, Vite, Tailwind CSS, Playwright, GitHub Actions |
+| **[Portfolio](https://github.com/SaIdEeVaN/portfolio)**<br>[Live site](https://saideevan-portfolio.vercel.app) | My personal site, with case-study pages for each project. GitHub Actions checks the build, lint, types and browser tests on pull requests and pushes to `main`. | Next.js, TypeScript, Tailwind CSS, Playwright |
 | **[E-commerce Store](https://github.com/SaIdEeVaN/ecommerce-store)**<br>[Live demo](https://ecommerce-store-saideevan.vercel.app) | A full-stack store with a cart, checkout, order history and an admin dashboard for products and orders. | Next.js, TypeScript, Prisma, PostgreSQL, NextAuth |
 | **[Blog Platform](https://github.com/SaIdEeVaN/blog-platform)**<br>[Live demo](https://blog-platform-saideevan.vercel.app) | A multi-user blog with accounts, a post editor, comments and a dashboard. | Next.js, Prisma, PostgreSQL, NextAuth |
 | **[Task Manager](https://github.com/SaIdEeVaN/task-manager)**<br>[Live demo](https://task-manager-saideevan.vercel.app) | A task tracker with registration, login and a per-user task list. | Next.js, TypeScript, Prisma, PostgreSQL, JWT |
@@ -57,6 +56,7 @@ I'm a B.E. Computer Science and Engineering (Cyber Security) student at **Rajala
 
 **Databases**<br>
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
